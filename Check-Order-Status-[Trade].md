@@ -1,7 +1,8 @@
-POST order-info
-Permission
-Trade APIs are private. When using trade APIs, you need to API ID and Secret has trade permission.
-Parameters
+### POST order-info
+### Permission
+**Trade APIs are private. When using trade APIs, you need to API ID and Secret has trade permission.**
+
+### Parameters
  
 parameter	type	mandatory	value(s)	remarks	   
 api_key	string	true			   
@@ -23,10 +24,14 @@ price
 total_fee
 	decimal	true			   
 filled_quantity
-	decimal	true			 
-Please be noted that parameter names are case sensitive.
-Response Sample
-POST order-info
+	decimal	true
+			 
+**Please be noted that parameter names are case sensitive.**
+**Response Sample**
+### POST order-info
+
+<pre>
+<code>
 {
 	"status":"ok",
 	"timestamp":1537883934304,
@@ -40,3 +45,5 @@ POST order-info
 		}
 	]
 }
+</code>
+</pre>
