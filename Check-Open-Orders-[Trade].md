@@ -1,8 +1,8 @@
-POST open-orders
-Permission
-Trade APIs are private. When using trade APIs, you need API ID and Secret has trade permission.
-Parameters
- 
+### POST open-orders
+### Permission
+**Trade APIs are private. When using trade APIs, you need API ID and Secret has trade permission.**
+**Parameters**
+
 parameter	type	mandatory	value(s)	remarks	   
 api_key	string	true			   
 symbol	string	true			   
@@ -20,10 +20,14 @@ type	string	true
 price	decimal	true			   
 units_filled	decimal	true			   
 units_total	decimal	true			   
-estimated_total	decimal	true			 
-Please be noted that parameter names are case sensitive.
-Response Sample
-POST open-orders
+estimated_total	decimal	true	
+		 
+**Please be noted that parameter names are case sensitive.**
+**Response Sample**
+**POST open-orders**
+
+<pre>
+<code>
 {
 "status":"ok",
 "orders":[
@@ -57,3 +61,5 @@ POST open-orders
 ],
 "timestamp":1537883201960
 } 
+</pre>
+</code>
