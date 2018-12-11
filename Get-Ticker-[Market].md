@@ -131,26 +131,33 @@ All API users.
 **Please be noted that parameter names are case sensitive.**
 ### Response Sample
 **GET get-ticker?symbol=BCH_BTC"**
-`{`
- 	`"status":"ok",`
-	`"ticker":[`
-		`{`
-			`"symbol":"BCH_BTC",`
-			`"24hrHigh":0.05,`
-			`"last":0.0001,`
-			`"24hrVol":0.2525,`
-			`"ask":0.0001,`
-			`"24hrLow":0.0001,`
-			`"bid":0.0001`
-		`}`
-	`],`
-	`"timestamp":1537881682945`
-`}`
-
+<pre>
+<code>
+{
+ 	"status":"ok",
+	"ticker":[
+		{
+			"symbol":"BCH_BTC",
+			"24hrHigh":0.05,
+			"last":0.0001,
+			"24hrVol":0.2525,
+			"ask":0.0001,
+			"24hrLow":0.0001,
+			"bid":0.0001
+		}
+	],
+	"timestamp":1537881682945
+}
+</code>
+</pre>
 **Error Code**
 * Incorrect symbol parameter
-`{`
-    `"description":"Invalid Symbol.",`
-    `"status":"error",`
-    `"timestamp":1516801104095`
-`}`
+<pre>
+<code>
+{
+    "description":"Invalid Symbol.",
+    "status":"error",
+    "timestamp":1516801104095
+}
+</code>
+</pre>
