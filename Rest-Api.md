@@ -34,13 +34,40 @@ Users can get latest market data via market APIs. Market APIs are public.
 </table>
 
 
-Trade API
+### Trade API
 Users can trade via trade APIs in Exchange. Trade APIs are private. When using trade APIs, you need to sign according to API ID and Secret with trade permission.
  
-Features	API	Details	   
-Get Account Balance	POST get-balance	Details	   
-Place Order	POST create-order	Details	   
-Check Order Status	POST order-info	Details	   
-Cancel Order	POST cancel-order	Details	   
-Check Open Orders	POST open-orders	Details	 
-
+<table>
+<thead>
+		<tr>
+			<th align="left">Features</th>
+			<th align="left">API</th>
+			<th align="left">Details</th>
+		</tr>
+		<tr>
+			<td>Get Account Balance</td>
+			<td>POST get-balance</td>
+			<td>Details</td>
+		</tr>
+		<tr>
+			<td>Place Order</td>
+			<td>POST create-order</td>
+			<td>Details</td>
+		</tr>
+		<tr>
+			<td>Check Order Status</td>
+			<td>POST order-info</td>
+			<td>Details</td>
+		</tr>
+		<tr>
+			<td>Cancel Order</td>
+			<td>POST cancel-order</td>
+			<td>Details</td>
+		</tr>
+		<tr>
+			<td>Check Open Orders</td>
+			<td>POST open-orders</td>
+			<td>Details</td>
+		</tr>
+</thead>
+</table>
