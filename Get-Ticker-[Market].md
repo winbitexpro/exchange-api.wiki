@@ -128,9 +128,9 @@ All API users.
 </tr>
 </tbody>
 </table>
-**Please be noted that parameter names are case sensitive.**
+<p>Please be noted that parameter names are case sensitive.</p>
 ### Response Sample
-**GET get-ticker?symbol=BCH_BTC"**
+<p>GET get-ticker?symbol=BCH_BTC</p>
 <pre>
 <code>
 {
@@ -150,8 +150,8 @@ All API users.
 }
 </code>
 </pre>
-**Error Code**
-* Incorrect symbol parameter
+### Error Code
+<p>Incorrect symbol parameter</p>
 <pre>
 <code>
 {
